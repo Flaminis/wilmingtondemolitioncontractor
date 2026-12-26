@@ -1,0 +1,29 @@
+# Wilmington Demolition Contractor
+> Independent quote and referral service for demolition contractor in Wilmington, North Carolina (New Hanover, Brunswick & Pender Counties). Not a contractor.
+
+## Disclosure
+Wilmington Demolition Contractor forwards homeowner and property-owner quote requests to independent local providers who perform the work and set their own prices. Phone: Phone line coming soon. Email: 9mzk53z1@mail.grokbot.com.
+
+## Services
+- [Residential house demolition](https://flaminis.github.io/wilmingtondemolitioncontractor/services/house-demolition/): Full teardowns for older homes, storm-damaged cottages, and rebuild lots.
+- [Sheds, garages & decks](https://flaminis.github.io/wilmingtondemolitioncontractor/services/garage-shed-and-deck-removal/): Smaller teardown jobs with quick haul-off and swept lot cleanup.
+- [Commercial & retail demo](https://flaminis.github.io/wilmingtondemolitioncontractor/services/commercial-demolition/): Controlled teardowns, selective interior strip-outs, and concrete removal.
+- [Concrete, slabs & pools](https://flaminis.github.io/wilmingtondemolitioncontractor/services/concrete-and-driveway-removal/): Breaking and hauling out driveways, patios, footings, and in-ground pools.
+- [Mobile home removal](https://flaminis.github.io/wilmingtondemolitioncontractor/services/mobile-home-demolition/): Safe teardown and disposal of unlivable single-wide and double-wide homes.
+- [Debris haul-off & grading](https://flaminis.github.io/wilmingtondemolitioncontractor/services/lot-clearing-and-grading/): Post-demolition debris disposal, vegetation clearing, and pad prep.
+
+## Service Areas
+- [Wilmington](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/wilmington/): Downtown, Midtown, Ogden & Monkey Junction
+- [Leland](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/leland/): West across Cape Fear River
+- [Carolina Beach](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/carolina-beach/): Pleasure Island coastal lots
+- [Wrightsville Beach](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/wrightsville-beach/): Coastal barrier island
+- [Hampstead](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/hampstead/): North along US-17 in Pender County
+- [Kure Beach](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/kure-beach/): South Pleasure Island
+- [Castle Hayne](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/castle-hayne/): North New Hanover County
+- [Southport](https://flaminis.github.io/wilmingtondemolitioncontractor/areas/southport/): SW Brunswick County coast
+
+## Key Pages
+- [Cost Guide](https://flaminis.github.io/wilmingtondemolitioncontractor/costs/)
+- [FAQ](https://flaminis.github.io/wilmingtondemolitioncontractor/faq/)
+- [Request Quotes](https://flaminis.github.io/wilmingtondemolitioncontractor/quote/)
+- [About & Photo Credits](https://flaminis.github.io/wilmingtondemolitioncontractor/about/)
